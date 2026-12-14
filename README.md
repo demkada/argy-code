@@ -5,7 +5,7 @@
 50+ expert AI profiles in one agent — Clean Code, TDD, cloud architects, security, networks, COBOL, ABAP, every programming language. Interactive for daily work, autonomous for CI/CD. Governed by the [Argy LLM Gateway](https://argy.cloud/en/llm-gateway) (quotas, filters, audit).
 
 [![npm](https://img.shields.io/npm/v/@argy-cloud/code)](https://www.npmjs.com/package/@argy-cloud/code)
-[![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-blue)](https://github.com/demkada/argy-code/releases)
+[![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-blue)](https://argy.cloud/en/argy-code)
 [![Docs](https://img.shields.io/badge/docs-argy.cloud-informational)](https://argy.cloud/en/docs/developer-guide)
 
 ---
@@ -36,10 +36,6 @@ winget install demkada.ArgyCode
 
 # PowerShell one-liner
 irm https://argy.cloud/install.ps1 | iex
-
-# Scoop
-scoop bucket add argy https://github.com/demkada/scoop-argy
-scoop install argy
 ```
 
 ### npm (all platforms)
@@ -47,6 +43,9 @@ scoop install argy
 ```bash
 npm install -g @argy-cloud/code
 ```
+
+Windows exposes **Argy Code** and its official icon through the PE resources in `argy.exe`.
+On macOS and Linux, the product is **Argy Code** and the installed executable is `argy`. Both ship as standalone command-line binaries: no `.app` bundle or `.desktop` entry and no dedicated icon for the CLI process is expected. Use `argy --version` to identify the build. On macOS, `codesign -dv --verbose=4 /path/to/argy` reports the signing identifier `cloud.argy.code` on signed builds.
 
 ---
 
