@@ -4,7 +4,7 @@
 
 50+ expert AI profiles in one agent — Clean Code, TDD, cloud architects, security, networks, COBOL, ABAP, every programming language. Interactive for daily work, autonomous for CI/CD. Governed by the [Argy LLM Gateway](https://argy.cloud/en/llm-gateway) (quotas, filters, audit).
 
-[![npm](https://img.shields.io/npm/v/@argy-cloud/code)](https://www.npmjs.com/package/@argy-cloud/code)
+[![npm](https://img.shields.io/npm/v/@argycloud/code)](https://www.npmjs.com/package/@argycloud/code)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-blue)](https://argy.cloud/en/argy-code)
 [![Docs](https://img.shields.io/badge/docs-argy.cloud-informational)](https://argy.cloud/en/docs/developer-guide)
 
@@ -41,7 +41,7 @@ irm https://argy.cloud/install.ps1 | iex
 ### npm (all platforms)
 
 ```bash
-npm install -g @argy-cloud/code
+npm install -g @argycloud/code
 ```
 
 Windows exposes **Argy Code** and its official icon through the PE resources in `argy.exe`.
@@ -266,7 +266,7 @@ for await (const event of stream) {
 - [Website](https://argy.cloud/en/argy-code)
 - [Documentation](https://argy.cloud/en/docs/developer-guide)
 - [Argy Portal](https://portal.argy.cloud) — free account
-- [npm package](https://www.npmjs.com/package/@argy-cloud/code)
+- [npm package](https://www.npmjs.com/package/@argycloud/code)
 - [LLM Gateway](https://argy.cloud/en/llm-gateway)
 - [Pricing](https://argy.cloud/en/pricing)
 
